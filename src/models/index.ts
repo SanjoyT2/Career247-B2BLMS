@@ -1,0 +1,38 @@
+export { default as Organization } from "./Organization";
+export { default as User } from "./User";
+export { default as Program } from "./Program";
+export { default as Module } from "./Module";
+export { default as Lesson } from "./Lesson";
+export { default as ContentBlock } from "./ContentBlock";
+export { default as ContentEmbedding } from "./ContentEmbedding";
+export { default as Cohort } from "./Cohort";
+export { default as Enrollment } from "./Enrollment";
+export { default as ProgressRecord } from "./ProgressRecord";
+export { default as QuestionBank } from "./QuestionBank";
+export { default as Question } from "./Question";
+export { default as Assessment } from "./Assessment";
+export { default as AssessmentSubmission } from "./AssessmentSubmission";
+export { default as AiConversation } from "./AiConversation";
+export { default as AiMessage } from "./AiMessage";
+export { default as Notification } from "./Notification";
+export { default as AuditLog } from "./AuditLog";
+
+// Re-export interfaces
+export type { IOrganization } from "./Organization";
+export type { IUser } from "./User";
+export type { IProgram } from "./Program";
+export type { IModule } from "./Module";
+export type { ILesson } from "./Lesson";
+export type { IContentBlock } from "./ContentBlock";
+export type { IContentEmbedding } from "./ContentEmbedding";
+export type { ICohort } from "./Cohort";
+export type { IEnrollment } from "./Enrollment";
+export type { IProgressRecord } from "./ProgressRecord";
+export type { IQuestionBank } from "./QuestionBank";
+export type { IQuestion, IQuestionOption } from "./Question";
+export type { IAssessment } from "./Assessment";
+export type { IAssessmentSubmission } from "./AssessmentSubmission";
+export type { IAiConversation } from "./AiConversation";
+export type { IAiMessage } from "./AiMessage";
+export type { INotification } from "./Notification";
+export type { IAuditLog } from "./AuditLog";
